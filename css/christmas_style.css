@@ -14,13 +14,13 @@
 
 html {
  height: 100%;
-  background-color: #c1dbf7x; /* For browsers that do not support gradients */
-  background-image: linear-gradient( 
+  background-color: #f792b4;  /*For browsers that do not support gradients*/
+ /* background-image: linear-gradient( 
 #62aefc,
 #83befc,
 #a4cffc,
 #c1dbf7
-
+*/
      
  
   );   
@@ -31,13 +31,14 @@ margin-top: 100px;
  text-align: center;
 margin-top: 170px;    
 overflow: hidden; /* Prevent scrollbars */
+background-image: url("candyCane_Background.jpg");     
     
 }
 
 
 #countdown {
 font-size: 42px;
-color: white;
+color: #e01b3f;
 margin-top:50px;
     font-family:snowtop,fantasy,sans-serif;
      text-transform: uppercase;
@@ -45,7 +46,7 @@ margin-top:50px;
     
 
     #message {
-color: floralwhite;    
+color: #e01b3f;    
 font-size: 40px;
 font-family:lights,fantasy,sans-serif;
 
